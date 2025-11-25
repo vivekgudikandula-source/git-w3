@@ -1,0 +1,226 @@
+.v{
+    margin: 0%;
+    padding: 0%;
+/* border:2px solid; */
+height: 500px;
+background-image:url("https://t4.ftcdn.net/jpg/10/68/45/13/360_F_1068451340_vhn2fbtjm6LreYQxJWZTl7SpjZcqB9cg.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+h1{
+    text-align: center;
+    background-color: black;
+    color:white;
+margin-top: 350px;
+width: 350px;
+text-align: center;
+margin-left: 550px;
+}
+
+.h2{
+text-align: center;
+font-weight: lighter;
+}
+
+.h4{
+      text-align: center;
+    font-weight: lighter;
+    font-style: italic;
+  
+}
+
+.p{
+    text-align: center;
+    /* border: 2px solid; */
+    margin: 230px;
+    margin-top: -15px;
+
+}
+
+.p3{
+   text-align: center; 
+   margin-top: -10px;
+}
+
+.img{
+    margin-top: -100px;
+   width: 30%;
+   margin-left: 220px;
+}
+
+.aside{
+    margin: 200px;
+    margin-top: -300px;
+    margin-left: 800px;
+    font-family: sans-serif;
+}
+
+#f{
+    text-align: center;
+    margin-left: 130px;
+  
+}
+
+.v1{
+ margin-left: 130px;
+ letter-spacing: 6px;
+}
+
+.v2{
+    background-color: rgb(52, 52, 52);
+    color:white;
+    width: 700px;
+    margin-left: 130px;
+     
+}
+
+.v3{
+ margin-left: 130px;
+  letter-spacing: 6px;
+}
+
+.v4{
+    background-color: rgb(52, 52, 52);
+    color:white;
+    width: 700px;
+    margin-left: 130px;
+}
+.v5{
+ margin-left: 130px;
+  letter-spacing: 6px;
+}
+
+#v6{
+
+    background-color: rgb(52, 52, 52);
+    color: white;
+    width: 700px;
+    margin-left: 130px;
+}
+
+
+
+.v7{
+border: 2px solid;
+height: 120px;
+margin: 0%;
+background-color: rgb(88, 88, 88);
+color: white;
+display: flex;
+justify-content: space-between;
+font-size: larger;
+}
+
+.v8{
+    /* border: 2px solid; */
+    height:400px ;
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.2hxu6jq-H6H6WG3CPvUBBwAAAA?pid=ImgDet&w=159&h=159&c=7&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    margin: 0%;
+}
+h3{
+    text-align: center;
+    margin-top: -200px;
+    color: white;
+    letter-spacing: 4px;
+}
+
+.v9{
+    text-align: center;
+    color: grey;
+    font-size: 30px;
+}
+
+.v10{
+    text-align: center;
+}
+
+/* .v11{
+    margin-top: -300px;
+    margin-left: 400px;
+}
+
+article>img>aside{
+margin-top:-300px ;
+} */
+
+.l{
+    margin-left: 100px;
+}
+
+.k{
+height: 250px;
+width: 250px;
+margin-right: 30px;
+}
+
+.m{
+   margin-left: 100px;  
+}
+
+.j{
+    height: 250px;
+width: 250px;
+margin-right: 30px;
+}
+
+button{
+margin-left: 700px;
+}
+
+.x{
+/* border: 2px solid; */
+height: 400px;
+background-image: url(https://static-cse.canva.com/image/2147/Misty-Blue_Set2_7.png);
+
+background-repeat: no-repeat;
+background-size: cover;
+margin:0%;
+
+}
+
+.vv{
+    text-align: center;
+    color:black;
+    font-size: 80px;
+}
+
+
+#hii{
+    color:grey;
+}
+
+.q{
+    text-align: center;
+    font-style: italic;
+}
+
+.hl{
+    height: 400px;
+    width: min-content;
+}
+
+.y{
+    margin-top: -400px;
+    margin-left: 800px;
+
+}
+.f{
+width:340px;
+}
+
+
+.Z{
+    width: 150px;
+    background-color: black;
+    color: white;
+    margin-left: 800px;
+}
+
+#e4{
+ text-align: center; 
+ margin-top: -50px; 
+}
